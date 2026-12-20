@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#813D8F">
+  <title>Notícia | Olhar Teresinense</title>
+  <link rel="stylesheet" href="https://unpkg.com/spectre.css/dist/spectre.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+<header><div class="container topo"><a class="logo" href="index.html">Olhar Teresinense</a><button id="menuButton">Menu</button><nav id="menu"><a href="index.html">Início</a><a href="index.html#noticias">Notícias</a><a href="about.html">Sobre</a></nav><button data-tema>Claro / Escuro</button></div></header>
+<main class="container layout pagina-artigo">
+  <article>
+    <a href="index.html">Voltar às notícias</a>
+    <p class="categoria" id="categoriaArtigo">ESPORTE</p>
+    <h1 id="tituloArtigo">Wallace Lemos cobra evolução do Teresina</h1>
+    <p id="resumoArtigo"></p>
+    <p id="dataArtigo">Olhar Teresinense · 2026</p>
+    <img class="foto-artigo" id="fotoArtigo" src="https://www.teresinaesporteclube.com.br/uploads/institucional/JsW_q4b3w4ykSLU5vMDBj0LRznhpTQyb7IWj1KwuJm_V42BD6CnuN3ckYDEp0gh96E9xdvapTY8JO9NGk0NrQ-AUCpHjJ.jpg" alt="Imagem da notícia">
+    <p id="textoArtigo">O treinador destacou a importância da preparação e da evolução da equipe para os próximos compromissos.</p>
+    <p id="fonteArtigo"></p>
+    <section class="caixa comentarios">
+      <h2>Comentários</h2>
+      <form id="formComentario">
+        <label for="nomeComentario">Nome</label><input class="form-input" id="nomeComentario" required>
+        <label for="textoComentario">Comentário</label><textarea class="form-input" id="textoComentario" required></textarea>
+        <button class="btn btn-primary" type="submit">Enviar comentário</button>
+        <button class="btn" type="button" id="removerComentario">Remover último</button>
+      </form>
+      <div id="listaComentarios"></div>
+    </section>
+  </article>
+  <aside><section class="caixa"><h3>Notícias relacionadas</h3><p><a href="article.html?id=2">Notícias da cidade</a></p><p><a href="article.html?id=3">Metrô de Teresina</a></p><p><a href="article.html?id=5">Programação de Natal</a></p></section><section class="caixa"><h3>Publicidade</h3><div class="anuncio">Anuncie aqui</div></section></aside>
+</main>
+<footer><div class="container rodape"><div><strong>Olhar Teresinense</strong><p>Informação local.</p></div><div><a href="index.html">Início</a><a href="about.html">Sobre</a></div></div><p class="direitos">Projeto acadêmico · Grupo F</p></footer>
+<div id="aviso" role="status"></div>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#813D8F">
+  <title>Sobre | Olhar Teresinense</title>
+  <link rel="stylesheet" href="https://unpkg.com/spectre.css/dist/spectre.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+<header><div class="container topo"><a class="logo" href="index.html">Olhar Teresinense</a><button id="menuButton">Menu</button><nav id="menu"><a href="index.html">Início</a><a href="index.html#noticias">Notícias</a><a href="about.html">Sobre</a></nav><button data-tema>Claro / Escuro</button></div></header>
+<main class="container sobre">
+  <h1>Sobre o portal</h1>
+  <p>O Olhar Teresinense é um portal de notícias criado como projeto acadêmico. Nosso objetivo é apresentar informações sobre Teresina nas áreas de cidade, esporte, política, educação e cultura.</p>
+  <h2>Nossa equipe</h2>
+  <p>Grupo F · Framework utilizado: Spectre.css.</p>
+  <div class="equipe">
+    <section class="caixa"><h3>Jaciel</h3><p>Aplicação CSS.</p></section>
+    <section class="caixa"><h3>Gustavo</h3><p>Estruturação HTML.</p></section>
+    <section class="caixa"><h3>Adryan</h3><p>Pesquisa das Notícias.</p></section>
+  </div>
+  <h2>Perguntas frequentes</h2>
+  <section class="caixa">
+    <button class="pergunta">Como enviar uma notícia?</button><p class="resposta" hidden>Preencha o formulário de contato desta página com sua sugestão.</p>
+    <button class="pergunta">Como anunciar no portal?</button><p class="resposta" hidden>Entre em contato com a equipe pelo formulário abaixo.</p>
+  </section>
+  <section class="caixa" id="contato">
+    <h2>Envie sua pauta</h2>
+    <form id="formContato">
+      <label for="nomeContato">Nome</label><input class="form-input" id="nomeContato" required>
+      <label for="emailContato">E-mail</label><input class="form-input" id="emailContato" type="email" required>
+      <label for="mensagemContato">Mensagem</label><textarea class="form-input" id="mensagemContato" required></textarea>
+      <button class="btn btn-primary" type="submit">Enviar</button>
+    </form>
+  </section>
+</main>
+<footer><div class="container rodape"><div><strong>Olhar Teresinense</strong><p>Informação local.</p></div><div><a href="index.html">Início</a><a href="about.html#contato">Envie sua pauta</a></div></div><p class="direitos">Projeto acadêmico · Grupo F</p></footer>
+<div id="aviso" role="status"></div>
+<script src="js/script.js"></script>
+</body>
+</html>

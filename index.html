@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#813D8F">
+  <title>Olhar Teresinense</title>
+  <link rel="stylesheet" href="https://unpkg.com/spectre.css/dist/spectre.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+<header>
+  <div class="container topo">
+    <a class="logo" href="index.html">Olhar Teresinense</a>
+    <button id="menuButton">Menu</button>
+    <nav id="menu">
+      <a href="index.html">Início</a>
+      <a href="#noticias">Notícias</a>
+      <a href="about.html">Sobre</a>
+    </nav>
+    <button data-tema>Claro / Escuro</button>
+  </div>
+</header>
+
+<main class="container">
+  <section class="destaque">
+    <img id="fotoDestaque" src="https://www.teresinaesporteclube.com.br/uploads/institucional/JsW_q4b3w4ykSLU5vMDBj0LRznhpTQyb7IWj1KwuJm_V42BD6CnuN3ckYDEp0gh96E9xdvapTY8JO9NGk0NrQ-AUCpHjJ.jpg" alt="Notícia de esporte">
+    <div>
+      <p id="categoriaDestaque">ESPORTE</p>
+      <h1 id="tituloDestaque">Wallace Lemos cobra evolução do Teresina</h1>
+      <p id="resumoDestaque">Treinador fala sobre a preparação da equipe.</p>
+      <a id="linkDestaque" href="article.html?id=1">Leia a notícia</a>
+      <div class="botoes"><button id="anterior">Anterior</button><button id="proximo">Próximo</button></div>
+    </div>
+  </section>
+
+  <section id="noticias">
+    <h2>Últimas notícias</h2>
+    <div class="filtros">
+      <button data-filtro="Todas">Todas</button>
+      <button data-filtro="Cidade">Cidade</button>
+      <button data-filtro="Esporte">Esporte</button>
+      <button data-filtro="Política">Política</button>
+      <button data-filtro="Educação">Educação</button>
+      <button data-filtro="Cultura">Cultura</button>
+    </div>
+    <div class="layout">
+      <div class="noticias" id="listaNoticias">
+        <article class="card-noticia" data-categoria="Esporte"><a href="article.html?id=1"><img src="https://www.teresinaesporteclube.com.br/uploads/institucional/JsW_q4b3w4ykSLU5vMDBj0LRznhpTQyb7IWj1KwuJm_V42BD6CnuN3ckYDEp0gh96E9xdvapTY8JO9NGk0NrQ-AUCpHjJ.jpg" alt="Esporte em Teresina"><div><strong>ESPORTE</strong><h3>Wallace Lemos cobra evolução do Teresina</h3><p>Treinador fala sobre a preparação da equipe.</p></div></a></article>
+        <article class="card-noticia" data-categoria="Cidade"><a href="article.html?id=2"><img src="https://blog.buser.com.br/wp-content/uploads/2022/08/01fc727d-b521-42a7-a704-e64e442ad93b-1.jpeg" alt="Vista da cidade de Teresina"><div><strong>CIDADE</strong><h3>Notícias e acontecimentos de Teresina</h3><p>Acompanhe informações sobre a capital.</p></div></a></article>
+        <article class="card-noticia" data-categoria="Política"><a href="article.html?id=3"><img src="https://www.pi.gov.br/wp-content/uploads/2026/07/Inauguracao-da-Estacao-Boa-Esperanca-Metro-de-Teresina-foto-gabriel-paulino-26.jpeg" alt="Estação do metrô de Teresina"><div><strong>POLÍTICA</strong><h3>Metrô de Teresina oferece transporte gratuito</h3><p>Serviço facilita o deslocamento da população.</p></div></a></article>
+        <article class="card-noticia" data-categoria="Educação"><a href="article.html?id=4"><img src="https://www.teresina.pi.gov.br/semec/wp-content/uploads/sites/43/2026/12/DSC_7841-scaled.jpg" alt="Atividade de educação"><div><strong>EDUCAÇÃO</strong><h3>Educação municipal realiza atividades</h3><p>Veja ações e notícias da área da educação.</p></div></a></article>
+        <article class="card-noticia" data-categoria="Cultura"><a href="article.html?id=5"><img src="https://portalodia.com/storage/38589/decoracao-natalina-karnak2.jpg" alt="Decoração natalina no Karnak"><div><strong>CULTURA</strong><h3>Programação natalina em Teresina</h3><p>Capital recebe decoração e atividades de Natal.</p></div></a></article>
+      </div>
+      <aside>
+        <section class="caixa"><h3>Previsão do tempo</h3><p class="temperatura">32°C</p><p>Teresina - informação ilustrativa.</p></section>
+        <section class="caixa"><h3>Publicidade</h3><div class="anuncio">Anuncie aqui</div></section>
+        <section class="caixa"><h3>Publique uma notícia</h3>
+          <form id="formNoticia">
+            <label for="novoTitulo">Título</label><input class="form-input" id="novoTitulo" required>
+            <label for="novaCategoria">Editoria</label><select class="form-select" id="novaCategoria" required><option value="">Escolha</option><option>Cidade</option><option>Esporte</option><option>Política</option><option>Educação</option><option>Cultura</option></select>
+            <label for="novoResumo">Resumo</label><textarea class="form-input" id="novoResumo" required></textarea>
+            <button class="btn btn-primary" type="submit">Publicar</button>
+            <button class="btn" type="button" id="removerNoticia">Remover última</button>
+          </form>
+        </section>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer><div class="container rodape"><div><strong>Olhar Teresinense</strong><p>Informação local.</p></div><div><a href="index.html">Início</a><a href="about.html">Sobre</a><a href="about.html#contato">Envie sua pauta</a></div></div><p class="direitos">Projeto acadêmico · Grupo F</p></footer>
+<div id="aviso" role="status"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
